@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-03T04:55:08+00:00",
+ "actualizado": "2026-12-04T05:53:54+00:00",
  "lugar": "Álamo Temapache, Veracruz",
  "riesgo": {
   "nivel": 0,
@@ -9,8 +9,8 @@
   "factores": [
    {
     "nombre": "Caudal pronosticado",
-    "detalle": "Pico de 21 m³/s (máximo del ensamble 21); crecida de 2 años: 1,124 m³/s",
-    "valor": 0.004
+    "detalle": "Pico de 19 m³/s (máximo del ensamble 19); crecida de 2 años: 1,124 m³/s",
+    "valor": 0.003
    },
    {
     "nombre": "Lluvia en la sierra (72 h)",
@@ -36,13 +36,6 @@
    "rp20": 2205
   },
   "serie": [
-   {
-    "fecha": "2026-11-19",
-    "caudal": 90.0,
-    "min": null,
-    "max": null,
-    "pron": false
-   },
    {
     "fecha": "2026-11-20",
     "caudal": 45.5,
@@ -130,8 +123,8 @@
    {
     "fecha": "2026-12-02",
     "caudal": 21.3,
-    "min": 21.3,
-    "max": 21.3,
+    "min": null,
+    "max": null,
     "pron": false
    },
    {
@@ -139,7 +132,7 @@
     "caudal": 19.4,
     "min": 19.4,
     "max": 19.4,
-    "pron": true
+    "pron": false
    },
    {
     "fecha": "2026-12-04",
@@ -166,42 +159,49 @@
     "fecha": "2026-12-07",
     "caudal": 12.6,
     "min": 12.6,
-    "max": 12.7,
+    "max": 12.6,
     "pron": true
    },
    {
     "fecha": "2026-12-08",
     "caudal": 11.9,
     "min": 11.9,
-    "max": 12.5,
+    "max": 12.0,
     "pron": true
    },
    {
     "fecha": "2026-12-09",
-    "caudal": 11.6,
-    "min": 11.5,
-    "max": 17.3,
+    "caudal": 11.5,
+    "min": 11.4,
+    "max": 12.1,
     "pron": true
    },
    {
     "fecha": "2026-12-10",
-    "caudal": 11.7,
+    "caudal": 11.3,
     "min": 11.2,
-    "max": 27.4,
+    "max": 13.4,
     "pron": true
    },
    {
     "fecha": "2026-12-11",
-    "caudal": 11.7,
-    "min": 11.1,
-    "max": 27.6,
+    "caudal": 11.3,
+    "min": 11.0,
+    "max": 43.8,
     "pron": true
    },
    {
     "fecha": "2026-12-12",
-    "caudal": 11.6,
+    "caudal": 11.4,
+    "min": 11.0,
+    "max": 72.3,
+    "pron": true
+   },
+   {
+    "fecha": "2026-12-13",
+    "caudal": 12.1,
     "min": 10.9,
-    "max": 26.4,
+    "max": 55.6,
     "pron": true
    }
   ]
@@ -495,13 +495,13 @@
    "aporta": "Caudal simulado del río y pronóstico a 10 días",
    "url": "https://www.globalfloods.eu/",
    "ok": true,
-   "fecha": "2026-12-03T04:55:08+00:00"
+   "fecha": "2026-12-04T05:53:54+00:00"
   },
   {
    "nombre": "Open-Meteo (modelos ECMWF, GFS, ICON y otros)",
    "aporta": "Lluvia pronosticada en Álamo y en la sierra, y temperatura en Álamo hora por hora",
    "url": "https://open-meteo.com/",
-   "ok": true,
+   "ok": false,
    "fecha": "2026-12-03T04:55:08+00:00"
   },
   {
@@ -509,21 +509,21 @@
    "aporta": "Pronóstico oficial para Álamo Temapache",
    "url": "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios",
    "ok": true,
-   "fecha": "2026-12-03T04:55:08+00:00"
+   "fecha": "2026-12-04T05:53:54+00:00"
   },
   {
    "nombre": "Centro Nacional de Huracanes (NHC · NOAA)",
    "aporta": "Huracanes y tormentas cerca de Veracruz",
    "url": "https://www.nhc.noaa.gov/",
    "ok": true,
-   "fecha": "2026-12-03T04:55:08+00:00"
+   "fecha": "2026-12-04T05:53:54+00:00"
   },
   {
    "nombre": "Protección Civil Veracruz",
    "aporta": "Alertas y refugios (captura manual)",
    "url": "https://www.veracruz.gob.mx/proteccioncivil/",
    "ok": true,
-   "fecha": "2026-12-03T04:55:08+00:00",
+   "fecha": "2026-12-04T05:53:54+00:00",
    "manual": true
   }
  ]
