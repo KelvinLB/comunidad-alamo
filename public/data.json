@@ -1,10 +1,10 @@
 {
  "version": 1,
- "actualizado": "2026-12-04T14:44:20+00:00",
+ "actualizado": "2026-12-04T22:28:23+00:00",
  "lugar": "Álamo Temapache, Veracruz",
  "riesgo": {
   "nivel": 0,
-  "probabilidad": 1,
+  "probabilidad": 2,
   "resumen": "El río está normal. No se espera lluvia fuerte esta semana.",
   "factores": [
    {
@@ -14,12 +14,12 @@
    },
    {
     "nombre": "Lluvia en la sierra (72 h)",
-    "detalle": "Hasta 6 mm en 3 días seguidos",
-    "valor": 0.014
+    "detalle": "Hasta 16 mm en 3 días seguidos",
+    "valor": 0.04
    },
    {
     "nombre": "Lluvia en Álamo (72 h)",
-    "detalle": "Hasta 4 mm en 3 días seguidos",
+    "detalle": "Hasta 3 mm en 3 días seguidos",
     "valor": 0.007
    },
    {
@@ -219,46 +219,46 @@
    "fecha": "2026-12-05",
    "mm": 0.0,
    "cuenca_mm": 0.0,
-   "prob": 2,
-   "tmax": 30,
+   "prob": 0,
+   "tmax": 29,
    "tmin": 22
   },
   {
    "fecha": "2026-12-06",
-   "mm": 0.2,
-   "cuenca_mm": 0.9,
+   "mm": 0.3,
+   "cuenca_mm": 0.3,
    "prob": 8,
    "tmax": 31,
-   "tmin": 23
+   "tmin": 22
   },
   {
    "fecha": "2026-12-07",
-   "mm": 0.1,
-   "cuenca_mm": 1.2,
-   "prob": 6,
+   "mm": 0.0,
+   "cuenca_mm": 2.8,
+   "prob": 4,
    "tmax": 26,
    "tmin": 19
   },
   {
    "fecha": "2026-12-08",
    "mm": 0.0,
-   "cuenca_mm": 0.5,
-   "prob": 0,
+   "cuenca_mm": 0.0,
+   "prob": 4,
    "tmax": 26,
-   "tmin": 18
+   "tmin": 19
   },
   {
    "fecha": "2026-12-09",
-   "mm": 0.0,
-   "cuenca_mm": 0.4,
-   "prob": 25,
-   "tmax": 26,
-   "tmin": 21
+   "mm": 0.3,
+   "cuenca_mm": 8.8,
+   "prob": 27,
+   "tmax": 27,
+   "tmin": 19
   },
   {
    "fecha": "2026-12-10",
-   "mm": 3.5,
-   "cuenca_mm": 4.7,
+   "mm": 3.0,
+   "cuenca_mm": 7.1,
    "prob": 45,
    "tmax": 21,
    "tmin": 16
@@ -266,63 +266,15 @@
  ],
  "horas": [
   {
-   "hora": "2026-12-04T07:00",
-   "t": 22,
-   "cod": 45,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-04T08:00",
-   "t": 22,
-   "cod": 45,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-04T09:00",
-   "t": 23,
-   "cod": 2,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-04T10:00",
-   "t": 25,
-   "cod": 2,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-04T11:00",
-   "t": 26,
-   "cod": 1,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-04T12:00",
-   "t": 28,
-   "cod": 1,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-04T13:00",
-   "t": 28,
-   "cod": 1,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-04T14:00",
-   "t": 29,
-   "cod": 1,
-   "dia": true
-  },
-  {
    "hora": "2026-12-04T15:00",
    "t": 29,
-   "cod": 0,
+   "cod": 1,
    "dia": true
   },
   {
    "hora": "2026-12-04T16:00",
    "t": 29,
-   "cod": 0,
+   "cod": 1,
    "dia": true
   },
   {
@@ -357,8 +309,8 @@
   },
   {
    "hora": "2026-12-04T22:00",
-   "t": 22,
-   "cod": 45,
+   "t": 21,
+   "cod": 0,
    "dia": false
   },
   {
@@ -423,68 +375,116 @@
   },
   {
    "hora": "2026-12-05T09:00",
-   "t": 24,
-   "cod": 45,
+   "t": 23,
+   "cod": 3,
    "dia": true
   },
   {
    "hora": "2026-12-05T10:00",
    "t": 25,
-   "cod": 1,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-05T11:00",
-   "t": 26,
    "cod": 3,
    "dia": true
   },
   {
-   "hora": "2026-12-05T12:00",
+   "hora": "2026-12-05T11:00",
    "t": 27,
    "cod": 1,
+   "dia": true
+  },
+  {
+   "hora": "2026-12-05T12:00",
+   "t": 28,
+   "cod": 3,
    "dia": true
   },
   {
    "hora": "2026-12-05T13:00",
    "t": 28,
-   "cod": 2,
+   "cod": 3,
    "dia": true
   },
   {
    "hora": "2026-12-05T14:00",
    "t": 29,
-   "cod": 1,
+   "cod": 3,
    "dia": true
   },
   {
    "hora": "2026-12-05T15:00",
-   "t": 30,
-   "cod": 1,
+   "t": 29,
+   "cod": 2,
    "dia": true
   },
   {
    "hora": "2026-12-05T16:00",
    "t": 29,
-   "cod": 1,
+   "cod": 2,
    "dia": true
   },
   {
    "hora": "2026-12-05T17:00",
    "t": 27,
-   "cod": 0,
+   "cod": 1,
    "dia": true
   },
   {
    "hora": "2026-12-05T18:00",
    "t": 25,
-   "cod": 0,
+   "cod": 1,
    "dia": false
   },
   {
    "hora": "2026-12-05T19:00",
    "t": 24,
    "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-05T20:00",
+   "t": 23,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-05T21:00",
+   "t": 23,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-05T22:00",
+   "t": 23,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-05T23:00",
+   "t": 22,
+   "cod": 1,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-06T00:00",
+   "t": 22,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-06T01:00",
+   "t": 22,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-06T02:00",
+   "t": 22,
+   "cod": 1,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-06T03:00",
+   "t": 22,
+   "cod": 45,
    "dia": false
   }
  ],
@@ -495,35 +495,35 @@
    "aporta": "Caudal simulado del río y pronóstico a 10 días",
    "url": "https://www.globalfloods.eu/",
    "ok": true,
-   "fecha": "2026-12-04T14:44:20+00:00"
+   "fecha": "2026-12-04T22:28:23+00:00"
   },
   {
    "nombre": "Open-Meteo (modelos ECMWF, GFS, ICON y otros)",
    "aporta": "Lluvia pronosticada en Álamo y en la sierra, y temperatura en Álamo hora por hora",
    "url": "https://open-meteo.com/",
    "ok": true,
-   "fecha": "2026-12-04T14:44:20+00:00"
+   "fecha": "2026-12-04T22:28:23+00:00"
   },
   {
    "nombre": "SMN · Conagua",
    "aporta": "Pronóstico oficial para Álamo Temapache",
    "url": "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios",
    "ok": true,
-   "fecha": "2026-12-04T14:44:20+00:00"
+   "fecha": "2026-12-04T22:28:23+00:00"
   },
   {
    "nombre": "Centro Nacional de Huracanes (NHC · NOAA)",
    "aporta": "Huracanes y tormentas cerca de Veracruz",
    "url": "https://www.nhc.noaa.gov/",
    "ok": true,
-   "fecha": "2026-12-04T14:44:20+00:00"
+   "fecha": "2026-12-04T22:28:23+00:00"
   },
   {
    "nombre": "Protección Civil Veracruz",
    "aporta": "Alertas y refugios (captura manual)",
    "url": "https://www.veracruz.gob.mx/proteccioncivil/",
    "ok": true,
-   "fecha": "2026-12-04T14:44:20+00:00",
+   "fecha": "2026-12-04T22:28:23+00:00",
    "manual": true
   }
  ]
