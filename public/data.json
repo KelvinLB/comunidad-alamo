@@ -1,10 +1,10 @@
 {
  "version": 1,
- "actualizado": "2026-12-16T23:59:28+00:00",
+ "actualizado": "2026-12-17T05:44:30+00:00",
  "lugar": "Álamo Temapache, Veracruz",
  "riesgo": {
   "nivel": 0,
-  "probabilidad": 2,
+  "probabilidad": 3,
   "resumen": "El río está normal. No se espera lluvia fuerte esta semana.",
   "factores": [
    {
@@ -14,12 +14,12 @@
    },
    {
     "nombre": "Lluvia en la sierra (72 h)",
-    "detalle": "Hasta 13 mm en 3 días seguidos",
-    "valor": 0.033
+    "detalle": "Hasta 14 mm en 3 días seguidos",
+    "valor": 0.034
    },
    {
     "nombre": "Lluvia en Álamo (72 h)",
-    "detalle": "Hasta 11 mm en 3 días seguidos",
+    "detalle": "Hasta 12 mm en 3 días seguidos",
     "valor": 0.023
    },
    {
@@ -36,13 +36,6 @@
    "rp20": 2205
   },
   "serie": [
-   {
-    "fecha": "2026-12-02",
-    "caudal": 21.3,
-    "min": null,
-    "max": null,
-    "pron": false
-   },
    {
     "fecha": "2026-12-03",
     "caudal": 19.4,
@@ -203,6 +196,13 @@
     "min": 12.5,
     "max": 73.6,
     "pron": true
+   },
+   {
+    "fecha": "2026-12-26",
+    "caudal": 17.5,
+    "min": 11.1,
+    "max": 225.5,
+    "pron": true
    }
   ]
  },
@@ -217,129 +217,93 @@
   },
   {
    "fecha": "2026-12-17",
-   "mm": 9.3,
-   "cuenca_mm": 4.3,
-   "prob": 100,
-   "tmax": 19,
+   "mm": 10.1,
+   "cuenca_mm": 1.5,
+   "prob": 98,
+   "tmax": 20,
    "tmin": 16
   },
   {
    "fecha": "2026-12-18",
-   "mm": 1.4,
-   "cuenca_mm": 4.6,
-   "prob": 98,
+   "mm": 1.0,
+   "cuenca_mm": 5.9,
+   "prob": 94,
    "tmax": 25,
    "tmin": 17
   },
   {
    "fecha": "2026-12-19",
-   "mm": 0.6,
-   "cuenca_mm": 4.1,
-   "prob": 47,
+   "mm": 0.4,
+   "cuenca_mm": 6.3,
+   "prob": 65,
+   "tmax": 24,
+   "tmin": 16
+  },
+  {
+   "fecha": "2026-12-20",
+   "mm": 1.0,
+   "cuenca_mm": 0.6,
+   "prob": 27,
    "tmax": 25,
    "tmin": 18
   },
   {
-   "fecha": "2026-12-20",
-   "mm": 1.2,
-   "cuenca_mm": 0.9,
-   "prob": 34,
-   "tmax": 24,
-   "tmin": 18
-  },
-  {
    "fecha": "2026-12-21",
-   "mm": 0.2,
-   "cuenca_mm": 0.3,
-   "prob": 37,
-   "tmax": 28,
+   "mm": 0.9,
+   "cuenca_mm": 0.0,
+   "prob": 35,
+   "tmax": 29,
    "tmin": 20
   },
   {
    "fecha": "2026-12-22",
-   "mm": 0.1,
-   "cuenca_mm": 0.1,
-   "prob": 2,
+   "mm": 0.0,
+   "cuenca_mm": 0.0,
+   "prob": 4,
    "tmax": 29,
-   "tmin": 19
+   "tmin": 20
   }
  ],
  "horas": [
   {
-   "hora": "2026-12-16T16:00",
-   "t": 22,
-   "cod": 3,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-16T17:00",
-   "t": 21,
-   "cod": 3,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-16T18:00",
-   "t": 20,
-   "cod": 3,
-   "dia": false
-  },
-  {
-   "hora": "2026-12-16T19:00",
-   "t": 19,
-   "cod": 3,
-   "dia": false
-  },
-  {
-   "hora": "2026-12-16T20:00",
-   "t": 19,
-   "cod": 2,
-   "dia": false
-  },
-  {
-   "hora": "2026-12-16T21:00",
+   "hora": "2026-12-16T22:00",
    "t": 18,
    "cod": 1,
    "dia": false
   },
   {
-   "hora": "2026-12-16T22:00",
-   "t": 17,
-   "cod": 2,
-   "dia": false
-  },
-  {
    "hora": "2026-12-16T23:00",
-   "t": 16,
+   "t": 17,
    "cod": 2,
    "dia": false
   },
   {
    "hora": "2026-12-17T00:00",
    "t": 16,
-   "cod": 3,
+   "cod": 2,
    "dia": false
   },
   {
    "hora": "2026-12-17T01:00",
    "t": 16,
-   "cod": 3,
+   "cod": 2,
    "dia": false
   },
   {
    "hora": "2026-12-17T02:00",
    "t": 16,
-   "cod": 3,
+   "cod": 2,
    "dia": false
   },
   {
    "hora": "2026-12-17T03:00",
-   "t": 17,
+   "t": 16,
    "cod": 3,
    "dia": false
   },
   {
    "hora": "2026-12-17T04:00",
-   "t": 18,
+   "t": 17,
    "cod": 3,
    "dia": false
   },
@@ -364,31 +328,31 @@
   {
    "hora": "2026-12-17T08:00",
    "t": 18,
-   "cod": 51,
+   "cod": 3,
    "dia": true
   },
   {
    "hora": "2026-12-17T09:00",
-   "t": 17,
+   "t": 18,
    "cod": 51,
    "dia": true
   },
   {
    "hora": "2026-12-17T10:00",
-   "t": 17,
-   "cod": 53,
+   "t": 18,
+   "cod": 51,
    "dia": true
   },
   {
    "hora": "2026-12-17T11:00",
-   "t": 18,
-   "cod": 53,
+   "t": 19,
+   "cod": 51,
    "dia": true
   },
   {
    "hora": "2026-12-17T12:00",
-   "t": 18,
-   "cod": 53,
+   "t": 19,
+   "cod": 51,
    "dia": true
   },
   {
@@ -399,32 +363,32 @@
   },
   {
    "hora": "2026-12-17T14:00",
-   "t": 19,
+   "t": 20,
    "cod": 53,
    "dia": true
   },
   {
    "hora": "2026-12-17T15:00",
-   "t": 18,
+   "t": 19,
    "cod": 53,
    "dia": true
   },
   {
    "hora": "2026-12-17T16:00",
-   "t": 18,
-   "cod": 51,
+   "t": 19,
+   "cod": 53,
    "dia": true
   },
   {
    "hora": "2026-12-17T17:00",
    "t": 18,
-   "cod": 51,
+   "cod": 53,
    "dia": true
   },
   {
    "hora": "2026-12-17T18:00",
    "t": 18,
-   "cod": 51,
+   "cod": 53,
    "dia": false
   },
   {
@@ -436,31 +400,31 @@
   {
    "hora": "2026-12-17T20:00",
    "t": 18,
-   "cod": 61,
+   "cod": 55,
    "dia": false
   },
   {
    "hora": "2026-12-17T21:00",
-   "t": 17,
-   "cod": 53,
+   "t": 18,
+   "cod": 61,
    "dia": false
   },
   {
    "hora": "2026-12-17T22:00",
    "t": 18,
-   "cod": 51,
+   "cod": 61,
    "dia": false
   },
   {
    "hora": "2026-12-17T23:00",
    "t": 18,
-   "cod": 53,
+   "cod": 55,
    "dia": false
   },
   {
    "hora": "2026-12-18T00:00",
    "t": 18,
-   "cod": 55,
+   "cod": 53,
    "dia": false
   },
   {
@@ -471,21 +435,57 @@
   },
   {
    "hora": "2026-12-18T02:00",
-   "t": 17,
+   "t": 18,
    "cod": 3,
    "dia": false
   },
   {
    "hora": "2026-12-18T03:00",
-   "t": 17,
-   "cod": 3,
+   "t": 18,
+   "cod": 51,
    "dia": false
   },
   {
    "hora": "2026-12-18T04:00",
    "t": 17,
+   "cod": 51,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-18T05:00",
+   "t": 17,
+   "cod": 2,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-18T06:00",
+   "t": 17,
    "cod": 3,
    "dia": false
+  },
+  {
+   "hora": "2026-12-18T07:00",
+   "t": 17,
+   "cod": 3,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-18T08:00",
+   "t": 18,
+   "cod": 3,
+   "dia": true
+  },
+  {
+   "hora": "2026-12-18T09:00",
+   "t": 19,
+   "cod": 2,
+   "dia": true
+  },
+  {
+   "hora": "2026-12-18T10:00",
+   "t": 21,
+   "cod": 0,
+   "dia": true
   }
  ],
  "avisos": [],
@@ -495,35 +495,35 @@
    "aporta": "Caudal simulado del río y pronóstico a 10 días",
    "url": "https://www.globalfloods.eu/",
    "ok": true,
-   "fecha": "2026-12-16T23:59:28+00:00"
+   "fecha": "2026-12-17T05:44:30+00:00"
   },
   {
    "nombre": "Open-Meteo (modelos ECMWF, GFS, ICON y otros)",
    "aporta": "Lluvia pronosticada en Álamo y en la sierra, y temperatura en Álamo hora por hora",
    "url": "https://open-meteo.com/",
    "ok": true,
-   "fecha": "2026-12-16T23:59:28+00:00"
+   "fecha": "2026-12-17T05:44:30+00:00"
   },
   {
    "nombre": "SMN · Conagua",
    "aporta": "Pronóstico oficial para Álamo Temapache",
    "url": "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios",
    "ok": true,
-   "fecha": "2026-12-16T23:59:28+00:00"
+   "fecha": "2026-12-17T05:44:30+00:00"
   },
   {
    "nombre": "Centro Nacional de Huracanes (NHC · NOAA)",
    "aporta": "Huracanes y tormentas cerca de Veracruz",
    "url": "https://www.nhc.noaa.gov/",
    "ok": true,
-   "fecha": "2026-12-16T23:59:28+00:00"
+   "fecha": "2026-12-17T05:44:30+00:00"
   },
   {
    "nombre": "Protección Civil Veracruz",
    "aporta": "Alertas y refugios (captura manual)",
    "url": "https://www.veracruz.gob.mx/proteccioncivil/",
    "ok": true,
-   "fecha": "2026-12-16T23:59:28+00:00",
+   "fecha": "2026-12-17T05:44:30+00:00",
    "manual": true
   }
  ]
