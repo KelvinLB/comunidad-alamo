@@ -1,10 +1,10 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T19:14:44+00:00",
+ "actualizado": "2026-12-22T23:49:39+00:00",
  "lugar": "Álamo Temapache, Veracruz",
  "riesgo": {
   "nivel": 0,
-  "probabilidad": 3,
+  "probabilidad": 5,
   "resumen": "El río está normal. No se espera lluvia fuerte esta semana.",
   "factores": [
    {
@@ -14,8 +14,8 @@
    },
    {
     "nombre": "Lluvia en la sierra (72 h)",
-    "detalle": "Hasta 15 mm en 3 días seguidos",
-    "valor": 0.037
+    "detalle": "Hasta 32 mm en 3 días seguidos",
+    "valor": 0.08
    },
    {
     "nombre": "Lluvia en Álamo (72 h)",
@@ -218,81 +218,57 @@
   {
    "fecha": "2026-12-23",
    "mm": 0.0,
-   "cuenca_mm": 2.5,
-   "prob": 15,
+   "cuenca_mm": 1.6,
+   "prob": 10,
    "tmax": 31,
    "tmin": 20
   },
   {
    "fecha": "2026-12-24",
-   "mm": 2.2,
-   "cuenca_mm": 7.0,
-   "prob": 65,
+   "mm": 5.4,
+   "cuenca_mm": 9.5,
+   "prob": 77,
    "tmax": 22,
-   "tmin": 16
+   "tmin": 13
   },
   {
    "fecha": "2026-12-25",
-   "mm": 0.7,
-   "cuenca_mm": 5.5,
-   "prob": 33,
-   "tmax": 20,
-   "tmin": 14
+   "mm": 6.4,
+   "cuenca_mm": 20.7,
+   "prob": 64,
+   "tmax": 16,
+   "tmin": 12
   },
   {
    "fecha": "2026-12-26",
    "mm": 0.0,
    "cuenca_mm": 0.0,
-   "prob": 2,
-   "tmax": 23,
+   "prob": 12,
+   "tmax": 22,
    "tmin": 13
   },
   {
    "fecha": "2026-12-27",
-   "mm": 10.4,
-   "cuenca_mm": 4.1,
-   "prob": 55,
-   "tmax": 21,
+   "mm": 0.6,
+   "cuenca_mm": 3.8,
+   "prob": 37,
+   "tmax": 23,
    "tmin": 15
   },
   {
    "fecha": "2026-12-28",
-   "mm": 1.6,
-   "cuenca_mm": 5.7,
-   "prob": 49,
+   "mm": 0.0,
+   "cuenca_mm": 1.0,
+   "prob": 39,
    "tmax": 23,
    "tmin": 17
   }
  ],
  "horas": [
   {
-   "hora": "2026-12-22T12:00",
-   "t": 26,
-   "cod": 3,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-22T13:00",
-   "t": 27,
-   "cod": 3,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-22T14:00",
-   "t": 28,
-   "cod": 2,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-22T15:00",
-   "t": 28,
-   "cod": 1,
-   "dia": true
-  },
-  {
    "hora": "2026-12-22T16:00",
    "t": 28,
-   "cod": 0,
+   "cod": 1,
    "dia": true
   },
   {
@@ -394,12 +370,12 @@
   {
    "hora": "2026-12-23T09:00",
    "t": 22,
-   "cod": 1,
+   "cod": 2,
    "dia": true
   },
   {
    "hora": "2026-12-23T10:00",
-   "t": 25,
+   "t": 24,
    "cod": 0,
    "dia": true
   },
@@ -411,7 +387,7 @@
   },
   {
    "hora": "2026-12-23T12:00",
-   "t": 29,
+   "t": 28,
    "cod": 0,
    "dia": true
   },
@@ -435,7 +411,7 @@
   },
   {
    "hora": "2026-12-23T16:00",
-   "t": 26,
+   "t": 27,
    "cod": 1,
    "dia": true
   },
@@ -454,36 +430,60 @@
   {
    "hora": "2026-12-23T19:00",
    "t": 23,
-   "cod": 1,
+   "cod": 2,
    "dia": false
   },
   {
    "hora": "2026-12-23T20:00",
-   "t": 23,
+   "t": 22,
    "cod": 3,
    "dia": false
   },
   {
    "hora": "2026-12-23T21:00",
-   "t": 23,
+   "t": 22,
    "cod": 3,
    "dia": false
   },
   {
    "hora": "2026-12-23T22:00",
-   "t": 23,
+   "t": 22,
    "cod": 3,
    "dia": false
   },
   {
    "hora": "2026-12-23T23:00",
-   "t": 22,
+   "t": 23,
    "cod": 3,
    "dia": false
   },
   {
    "hora": "2026-12-24T00:00",
    "t": 22,
+   "cod": 3,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-24T01:00",
+   "t": 21,
+   "cod": 51,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-24T02:00",
+   "t": 20,
+   "cod": 51,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-24T03:00",
+   "t": 19,
+   "cod": 51,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-24T04:00",
+   "t": 19,
    "cod": 3,
    "dia": false
   }
@@ -495,35 +495,35 @@
    "aporta": "Caudal simulado del río y pronóstico a 10 días",
    "url": "https://www.globalfloods.eu/",
    "ok": true,
-   "fecha": "2026-12-22T19:14:44+00:00"
+   "fecha": "2026-12-22T23:49:39+00:00"
   },
   {
    "nombre": "Open-Meteo (modelos ECMWF, GFS, ICON y otros)",
    "aporta": "Lluvia pronosticada en Álamo y en la sierra, y temperatura en Álamo hora por hora",
    "url": "https://open-meteo.com/",
    "ok": true,
-   "fecha": "2026-12-22T19:14:44+00:00"
+   "fecha": "2026-12-22T23:49:39+00:00"
   },
   {
    "nombre": "SMN · Conagua",
    "aporta": "Pronóstico oficial para Álamo Temapache",
    "url": "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios",
    "ok": true,
-   "fecha": "2026-12-22T19:14:44+00:00"
+   "fecha": "2026-12-22T23:49:39+00:00"
   },
   {
    "nombre": "Centro Nacional de Huracanes (NHC · NOAA)",
    "aporta": "Huracanes y tormentas cerca de Veracruz",
    "url": "https://www.nhc.noaa.gov/",
    "ok": true,
-   "fecha": "2026-12-22T19:14:44+00:00"
+   "fecha": "2026-12-22T23:49:39+00:00"
   },
   {
    "nombre": "Protección Civil Veracruz",
    "aporta": "Alertas y refugios (captura manual)",
    "url": "https://www.veracruz.gob.mx/proteccioncivil/",
    "ok": true,
-   "fecha": "2026-12-22T19:14:44+00:00",
+   "fecha": "2026-12-22T23:49:39+00:00",
    "manual": true
   }
  ]
