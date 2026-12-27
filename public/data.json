@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T01:27:46+00:00",
+ "actualizado": "2026-12-27T08:44:46+00:00",
  "lugar": "Álamo Temapache, Veracruz",
  "riesgo": {
   "nivel": 0,
@@ -14,13 +14,13 @@
    },
    {
     "nombre": "Lluvia en la sierra (72 h)",
-    "detalle": "Hasta 2 mm en 3 días seguidos",
-    "valor": 0.006
+    "detalle": "Hasta 3 mm en 3 días seguidos",
+    "valor": 0.007
    },
    {
     "nombre": "Lluvia en Álamo (72 h)",
-    "detalle": "Hasta 0 mm en 3 días seguidos",
-    "valor": 0
+    "detalle": "Hasta 2 mm en 3 días seguidos",
+    "valor": 0.004
    },
    {
     "nombre": "Avisos oficiales",
@@ -129,9 +129,9 @@
    },
    {
     "fecha": "2026-12-26",
-    "caudal": 17.3,
-    "min": 17.1,
-    "max": 18.2,
+    "caudal": 17.1,
+    "min": null,
+    "max": null,
     "pron": false
    },
    {
@@ -139,7 +139,7 @@
     "caudal": 27.2,
     "min": 27.2,
     "max": 27.2,
-    "pron": true
+    "pron": false
    },
    {
     "fecha": "2026-12-28",
@@ -208,33 +208,25 @@
  },
  "lluvia": [
   {
-   "fecha": "2026-12-26",
-   "mm": 0.0,
-   "cuenca_mm": 0.0,
-   "prob": 4,
-   "tmax": 25,
-   "tmin": 13
-  },
-  {
    "fecha": "2026-12-27",
    "mm": 0.0,
    "cuenca_mm": 0.0,
    "prob": 0,
    "tmax": 24,
-   "tmin": 13
+   "tmin": 14
   },
   {
    "fecha": "2026-12-28",
    "mm": 0.0,
    "cuenca_mm": 0.0,
-   "prob": 2,
+   "prob": 1,
    "tmax": 23,
-   "tmin": 10
+   "tmin": 11
   },
   {
    "fecha": "2026-12-29",
    "mm": 0.0,
-   "cuenca_mm": 2.3,
+   "cuenca_mm": 2.6,
    "prob": 2,
    "tmax": 21,
    "tmin": 15
@@ -245,68 +237,34 @@
    "cuenca_mm": 0.0,
    "prob": 0,
    "tmax": 24,
-   "tmin": 13
+   "tmin": 15
   },
   {
    "fecha": "2026-12-31",
    "mm": 0.0,
    "cuenca_mm": 0.0,
-   "prob": 4,
-   "tmax": 25,
-   "tmin": 15
+   "prob": 0,
+   "tmax": 26,
+   "tmin": 14
   },
   {
    "fecha": "2027-01-01",
    "mm": 0.0,
-   "cuenca_mm": 0.6,
-   "prob": 9,
+   "cuenca_mm": 0.0,
+   "prob": 10,
    "tmax": 26,
-   "tmin": 16
+   "tmin": 17
+  },
+  {
+   "fecha": "2027-01-02",
+   "mm": 1.8,
+   "cuenca_mm": 0.0,
+   "prob": 10,
+   "tmax": 27,
+   "tmin": 18
   }
  ],
  "horas": [
-  {
-   "hora": "2026-12-26T18:00",
-   "t": 20,
-   "cod": 0,
-   "dia": false
-  },
-  {
-   "hora": "2026-12-26T19:00",
-   "t": 19,
-   "cod": 0,
-   "dia": false
-  },
-  {
-   "hora": "2026-12-26T20:00",
-   "t": 18,
-   "cod": 0,
-   "dia": false
-  },
-  {
-   "hora": "2026-12-26T21:00",
-   "t": 17,
-   "cod": 0,
-   "dia": false
-  },
-  {
-   "hora": "2026-12-26T22:00",
-   "t": 17,
-   "cod": 0,
-   "dia": false
-  },
-  {
-   "hora": "2026-12-26T23:00",
-   "t": 16,
-   "cod": 0,
-   "dia": false
-  },
-  {
-   "hora": "2026-12-27T00:00",
-   "t": 16,
-   "cod": 0,
-   "dia": false
-  },
   {
    "hora": "2026-12-27T01:00",
    "t": 16,
@@ -333,7 +291,7 @@
   },
   {
    "hora": "2026-12-27T05:00",
-   "t": 16,
+   "t": 17,
    "cod": 0,
    "dia": false
   },
@@ -357,7 +315,7 @@
   },
   {
    "hora": "2026-12-27T09:00",
-   "t": 19,
+   "t": 20,
    "cod": 0,
    "dia": true
   },
@@ -405,7 +363,7 @@
   },
   {
    "hora": "2026-12-27T17:00",
-   "t": 21,
+   "t": 22,
    "cod": 0,
    "dia": true
   },
@@ -441,7 +399,7 @@
   },
   {
    "hora": "2026-12-27T23:00",
-   "t": 14,
+   "t": 15,
    "cod": 0,
    "dia": false
   },
@@ -486,6 +444,48 @@
    "t": 11,
    "cod": 0,
    "dia": false
+  },
+  {
+   "hora": "2026-12-28T07:00",
+   "t": 11,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2026-12-28T08:00",
+   "t": 12,
+   "cod": 0,
+   "dia": true
+  },
+  {
+   "hora": "2026-12-28T09:00",
+   "t": 15,
+   "cod": 0,
+   "dia": true
+  },
+  {
+   "hora": "2026-12-28T10:00",
+   "t": 19,
+   "cod": 0,
+   "dia": true
+  },
+  {
+   "hora": "2026-12-28T11:00",
+   "t": 21,
+   "cod": 0,
+   "dia": true
+  },
+  {
+   "hora": "2026-12-28T12:00",
+   "t": 22,
+   "cod": 0,
+   "dia": true
+  },
+  {
+   "hora": "2026-12-28T13:00",
+   "t": 22,
+   "cod": 0,
+   "dia": true
   }
  ],
  "avisos": [],
@@ -495,35 +495,35 @@
    "aporta": "Caudal simulado del río y pronóstico a 10 días",
    "url": "https://www.globalfloods.eu/",
    "ok": true,
-   "fecha": "2026-12-27T01:27:46+00:00"
+   "fecha": "2026-12-27T08:44:46+00:00"
   },
   {
    "nombre": "Open-Meteo (modelos ECMWF, GFS, ICON y otros)",
    "aporta": "Lluvia pronosticada en Álamo y en la sierra, y temperatura en Álamo hora por hora",
    "url": "https://open-meteo.com/",
    "ok": true,
-   "fecha": "2026-12-27T01:27:46+00:00"
+   "fecha": "2026-12-27T08:44:46+00:00"
   },
   {
    "nombre": "SMN · Conagua",
    "aporta": "Pronóstico oficial para Álamo Temapache",
    "url": "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios",
    "ok": true,
-   "fecha": "2026-12-27T01:27:46+00:00"
+   "fecha": "2026-12-27T08:44:46+00:00"
   },
   {
    "nombre": "Centro Nacional de Huracanes (NHC · NOAA)",
    "aporta": "Huracanes y tormentas cerca de Veracruz",
    "url": "https://www.nhc.noaa.gov/",
    "ok": true,
-   "fecha": "2026-12-27T01:27:46+00:00"
+   "fecha": "2026-12-27T08:44:46+00:00"
   },
   {
    "nombre": "Protección Civil Veracruz",
    "aporta": "Alertas y refugios (captura manual)",
    "url": "https://www.veracruz.gob.mx/proteccioncivil/",
    "ok": true,
-   "fecha": "2026-12-27T01:27:46+00:00",
+   "fecha": "2026-12-27T08:44:46+00:00",
    "manual": true
   }
  ]
