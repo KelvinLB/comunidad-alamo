@@ -1,10 +1,10 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T22:01:32+00:00",
+ "actualizado": "2026-12-31T02:36:00+00:00",
  "lugar": "Álamo Temapache, Veracruz",
  "riesgo": {
   "nivel": 0,
-  "probabilidad": 0,
+  "probabilidad": 1,
   "resumen": "El río está normal. No se espera lluvia fuerte esta semana.",
   "factores": [
    {
@@ -14,13 +14,13 @@
    },
    {
     "nombre": "Lluvia en la sierra (72 h)",
-    "detalle": "Hasta 1 mm en 3 días seguidos",
-    "valor": 0.002
+    "detalle": "Hasta 4 mm en 3 días seguidos",
+    "valor": 0.009
    },
    {
     "nombre": "Lluvia en Álamo (72 h)",
     "detalle": "Hasta 2 mm en 3 días seguidos",
-    "valor": 0.005
+    "valor": 0.004
    },
    {
     "nombre": "Avisos oficiales",
@@ -36,13 +36,6 @@
    "rp20": 2205
   },
   "serie": [
-   {
-    "fecha": "2026-12-16",
-    "caudal": 25.2,
-    "min": null,
-    "max": null,
-    "pron": false
-   },
    {
     "fecha": "2026-12-17",
     "caudal": 25.1,
@@ -203,6 +196,13 @@
     "min": 7.3,
     "max": 134.2,
     "pron": true
+   },
+   {
+    "fecha": "2027-01-09",
+    "caudal": 9.8,
+    "min": 7.2,
+    "max": 196.7,
+    "pron": true
    }
   ]
  },
@@ -218,26 +218,26 @@
   {
    "fecha": "2026-12-31",
    "mm": 0.0,
-   "cuenca_mm": 0.1,
-   "prob": 2,
+   "cuenca_mm": 0.0,
+   "prob": 0,
    "tmax": 26,
    "tmin": 16
   },
   {
    "fecha": "2027-01-01",
-   "mm": 1.1,
-   "cuenca_mm": 0.3,
-   "prob": 31,
-   "tmax": 27,
+   "mm": 0.7,
+   "cuenca_mm": 0.7,
+   "prob": 24,
+   "tmax": 26,
    "tmin": 18
   },
   {
    "fecha": "2027-01-02",
-   "mm": 1.2,
-   "cuenca_mm": 0.0,
-   "prob": 27,
+   "mm": 0.7,
+   "cuenca_mm": 0.4,
+   "prob": 35,
    "tmax": 26,
-   "tmin": 19
+   "tmin": 18
   },
   {
    "fecha": "2027-01-03",
@@ -245,50 +245,26 @@
    "cuenca_mm": 0.0,
    "prob": 0,
    "tmax": 28,
-   "tmin": 18
+   "tmin": 17
   },
   {
    "fecha": "2027-01-04",
-   "mm": 0.0,
-   "cuenca_mm": 0.2,
+   "mm": 0.6,
+   "cuenca_mm": 1.5,
    "prob": 4,
    "tmax": 28,
    "tmin": 17
   },
   {
    "fecha": "2027-01-05",
-   "mm": 0.0,
-   "cuenca_mm": 0.5,
-   "prob": 15,
+   "mm": 1.2,
+   "cuenca_mm": 2.1,
+   "prob": 16,
    "tmax": 28,
    "tmin": 19
   }
  ],
  "horas": [
-  {
-   "hora": "2026-12-30T15:00",
-   "t": 24,
-   "cod": 3,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-30T16:00",
-   "t": 24,
-   "cod": 3,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-30T17:00",
-   "t": 23,
-   "cod": 0,
-   "dia": true
-  },
-  {
-   "hora": "2026-12-30T18:00",
-   "t": 21,
-   "cod": 0,
-   "dia": false
-  },
   {
    "hora": "2026-12-30T19:00",
    "t": 20,
@@ -327,7 +303,7 @@
   },
   {
    "hora": "2026-12-31T01:00",
-   "t": 16,
+   "t": 17,
    "cod": 0,
    "dia": false
   },
@@ -346,31 +322,31 @@
   {
    "hora": "2026-12-31T04:00",
    "t": 16,
-   "cod": 1,
+   "cod": 3,
    "dia": false
   },
   {
    "hora": "2026-12-31T05:00",
    "t": 16,
-   "cod": 0,
+   "cod": 45,
    "dia": false
   },
   {
    "hora": "2026-12-31T06:00",
    "t": 16,
-   "cod": 0,
+   "cod": 45,
    "dia": false
   },
   {
    "hora": "2026-12-31T07:00",
    "t": 16,
-   "cod": 0,
+   "cod": 45,
    "dia": false
   },
   {
    "hora": "2026-12-31T08:00",
    "t": 17,
-   "cod": 2,
+   "cod": 45,
    "dia": true
   },
   {
@@ -381,20 +357,20 @@
   },
   {
    "hora": "2026-12-31T10:00",
-   "t": 21,
+   "t": 22,
    "cod": 0,
    "dia": true
   },
   {
    "hora": "2026-12-31T11:00",
-   "t": 23,
-   "cod": 1,
+   "t": 24,
+   "cod": 0,
    "dia": true
   },
   {
    "hora": "2026-12-31T12:00",
    "t": 25,
-   "cod": 1,
+   "cod": 0,
    "dia": true
   },
   {
@@ -406,25 +382,25 @@
   {
    "hora": "2026-12-31T14:00",
    "t": 26,
-   "cod": 3,
+   "cod": 2,
    "dia": true
   },
   {
    "hora": "2026-12-31T15:00",
-   "t": 25,
+   "t": 26,
    "cod": 3,
    "dia": true
   },
   {
    "hora": "2026-12-31T16:00",
    "t": 25,
-   "cod": 3,
+   "cod": 2,
    "dia": true
   },
   {
    "hora": "2026-12-31T17:00",
    "t": 24,
-   "cod": 2,
+   "cod": 0,
    "dia": true
   },
   {
@@ -436,7 +412,7 @@
   {
    "hora": "2026-12-31T19:00",
    "t": 21,
-   "cod": 1,
+   "cod": 0,
    "dia": false
   },
   {
@@ -447,7 +423,7 @@
   },
   {
    "hora": "2026-12-31T21:00",
-   "t": 21,
+   "t": 20,
    "cod": 3,
    "dia": false
   },
@@ -471,13 +447,13 @@
   },
   {
    "hora": "2027-01-01T01:00",
-   "t": 19,
+   "t": 20,
    "cod": 2,
    "dia": false
   },
   {
    "hora": "2027-01-01T02:00",
-   "t": 18,
+   "t": 19,
    "cod": 51,
    "dia": false
   },
@@ -485,6 +461,30 @@
    "hora": "2027-01-01T03:00",
    "t": 18,
    "cod": 51,
+   "dia": false
+  },
+  {
+   "hora": "2027-01-01T04:00",
+   "t": 19,
+   "cod": 51,
+   "dia": false
+  },
+  {
+   "hora": "2027-01-01T05:00",
+   "t": 19,
+   "cod": 51,
+   "dia": false
+  },
+  {
+   "hora": "2027-01-01T06:00",
+   "t": 19,
+   "cod": 51,
+   "dia": false
+  },
+  {
+   "hora": "2027-01-01T07:00",
+   "t": 20,
+   "cod": 3,
    "dia": false
   }
  ],
@@ -495,35 +495,35 @@
    "aporta": "Caudal simulado del río y pronóstico a 10 días",
    "url": "https://www.globalfloods.eu/",
    "ok": true,
-   "fecha": "2026-12-30T22:01:32+00:00"
+   "fecha": "2026-12-31T02:36:00+00:00"
   },
   {
    "nombre": "Open-Meteo (modelos ECMWF, GFS, ICON y otros)",
    "aporta": "Lluvia pronosticada en Álamo y en la sierra, y temperatura en Álamo hora por hora",
    "url": "https://open-meteo.com/",
    "ok": true,
-   "fecha": "2026-12-30T22:01:32+00:00"
+   "fecha": "2026-12-31T02:36:00+00:00"
   },
   {
    "nombre": "SMN · Conagua",
    "aporta": "Pronóstico oficial para Álamo Temapache",
    "url": "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios",
    "ok": true,
-   "fecha": "2026-12-30T22:01:32+00:00"
+   "fecha": "2026-12-31T02:36:00+00:00"
   },
   {
    "nombre": "Centro Nacional de Huracanes (NHC · NOAA)",
    "aporta": "Huracanes y tormentas cerca de Veracruz",
    "url": "https://www.nhc.noaa.gov/",
    "ok": true,
-   "fecha": "2026-12-30T22:01:32+00:00"
+   "fecha": "2026-12-31T02:36:00+00:00"
   },
   {
    "nombre": "Protección Civil Veracruz",
    "aporta": "Alertas y refugios (captura manual)",
    "url": "https://www.veracruz.gob.mx/proteccioncivil/",
    "ok": true,
-   "fecha": "2026-12-30T22:01:32+00:00",
+   "fecha": "2026-12-31T02:36:00+00:00",
    "manual": true
   }
  ]
