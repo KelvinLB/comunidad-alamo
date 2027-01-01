@@ -1,10 +1,10 @@
 {
  "version": 1,
- "actualizado": "2027-01-01T16:37:57+00:00",
+ "actualizado": "2027-01-01T22:41:55+00:00",
  "lugar": "Álamo Temapache, Veracruz",
  "riesgo": {
   "nivel": 0,
-  "probabilidad": 2,
+  "probabilidad": 3,
   "resumen": "El río está normal. No se espera lluvia fuerte esta semana.",
   "factores": [
    {
@@ -14,13 +14,13 @@
    },
    {
     "nombre": "Lluvia en la sierra (72 h)",
-    "detalle": "Hasta 13 mm en 3 días seguidos",
-    "valor": 0.032
+    "detalle": "Hasta 20 mm en 3 días seguidos",
+    "valor": 0.05
    },
    {
     "nombre": "Lluvia en Álamo (72 h)",
-    "detalle": "Hasta 7 mm en 3 días seguidos",
-    "valor": 0.014
+    "detalle": "Hasta 4 mm en 3 días seguidos",
+    "valor": 0.009
    },
    {
     "nombre": "Avisos oficiales",
@@ -212,16 +212,16 @@
    "mm": 0.3,
    "cuenca_mm": 0.1,
    "prob": 2,
-   "tmax": 26,
+   "tmax": 27,
    "tmin": 18
   },
   {
    "fecha": "2027-01-02",
-   "mm": 1.1,
-   "cuenca_mm": 0.5,
+   "mm": 1.4,
+   "cuenca_mm": 0.7,
    "prob": 39,
    "tmax": 26,
-   "tmin": 18
+   "tmin": 19
   },
   {
    "fecha": "2027-01-03",
@@ -236,99 +236,63 @@
    "mm": 0.0,
    "cuenca_mm": 0.0,
    "prob": 0,
-   "tmax": 29,
+   "tmax": 28,
    "tmin": 18
   },
   {
    "fecha": "2027-01-05",
    "mm": 0.0,
-   "cuenca_mm": 3.6,
+   "cuenca_mm": 4.8,
    "prob": 12,
    "tmax": 28,
-   "tmin": 19
+   "tmin": 20
   },
   {
    "fecha": "2027-01-06",
-   "mm": 6.7,
-   "cuenca_mm": 6.8,
+   "mm": 3.7,
+   "cuenca_mm": 7.1,
    "prob": 52,
    "tmax": 26,
    "tmin": 19
   },
   {
    "fecha": "2027-01-07",
-   "mm": 0.5,
-   "cuenca_mm": 2.2,
+   "mm": 0.8,
+   "cuenca_mm": 8.2,
    "prob": 31,
-   "tmax": 27,
+   "tmax": 26,
    "tmin": 19
   }
  ],
  "horas": [
   {
-   "hora": "2027-01-01T09:00",
-   "t": 21,
-   "cod": 0,
-   "dia": true
-  },
-  {
-   "hora": "2027-01-01T10:00",
-   "t": 23,
-   "cod": 1,
-   "dia": true
-  },
-  {
-   "hora": "2027-01-01T11:00",
-   "t": 24,
-   "cod": 1,
-   "dia": true
-  },
-  {
-   "hora": "2027-01-01T12:00",
-   "t": 25,
-   "cod": 2,
-   "dia": true
-  },
-  {
-   "hora": "2027-01-01T13:00",
-   "t": 25,
-   "cod": 2,
-   "dia": true
-  },
-  {
-   "hora": "2027-01-01T14:00",
-   "t": 26,
-   "cod": 2,
-   "dia": true
-  },
-  {
    "hora": "2027-01-01T15:00",
-   "t": 26,
-   "cod": 2,
+   "t": 27,
+   "cod": 1,
    "dia": true
   },
   {
    "hora": "2027-01-01T16:00",
-   "t": 25,
-   "cod": 1,
+   "t": 26,
+   "cod": 2,
    "dia": true
   },
   {
    "hora": "2027-01-01T17:00",
    "t": 24,
-   "cod": 1,
+   "cod": 0,
    "dia": true
   },
   {
    "hora": "2027-01-01T18:00",
    "t": 23,
-   "cod": 1,
+   "cod": 0,
    "dia": true
   },
   {
    "hora": "2027-01-01T19:00",
    "t": 22,
-   "cod": 1,
+   "cod": 0,
    "dia": false
   },
   {
@@ -339,7 +303,7 @@
   },
   {
    "hora": "2027-01-01T21:00",
-   "t": 20,
+   "t": 21,
    "cod": 0,
    "dia": false
   },
@@ -351,7 +315,7 @@
   },
   {
    "hora": "2027-01-01T23:00",
-   "t": 19,
+   "t": 20,
    "cod": 0,
    "dia": false
   },
@@ -363,50 +327,50 @@
   },
   {
    "hora": "2027-01-02T01:00",
-   "t": 18,
+   "t": 19,
    "cod": 51,
    "dia": false
   },
   {
    "hora": "2027-01-02T02:00",
-   "t": 18,
+   "t": 19,
    "cod": 51,
    "dia": false
   },
   {
    "hora": "2027-01-02T03:00",
-   "t": 18,
+   "t": 19,
    "cod": 51,
    "dia": false
   },
   {
    "hora": "2027-01-02T04:00",
-   "t": 18,
+   "t": 19,
    "cod": 51,
    "dia": false
   },
   {
    "hora": "2027-01-02T05:00",
-   "t": 19,
+   "t": 20,
    "cod": 51,
    "dia": false
   },
   {
    "hora": "2027-01-02T06:00",
-   "t": 19,
-   "cod": 3,
+   "t": 20,
+   "cod": 51,
    "dia": false
   },
   {
    "hora": "2027-01-02T07:00",
-   "t": 19,
-   "cod": 3,
+   "t": 20,
+   "cod": 51,
    "dia": false
   },
   {
    "hora": "2027-01-02T08:00",
    "t": 20,
-   "cod": 3,
+   "cod": 51,
    "dia": true
   },
   {
@@ -424,13 +388,13 @@
   {
    "hora": "2027-01-02T11:00",
    "t": 24,
-   "cod": 51,
+   "cod": 1,
    "dia": true
   },
   {
    "hora": "2027-01-02T12:00",
    "t": 25,
-   "cod": 51,
+   "cod": 3,
    "dia": true
   },
   {
@@ -453,7 +417,7 @@
   },
   {
    "hora": "2027-01-02T16:00",
-   "t": 24,
+   "t": 25,
    "cod": 51,
    "dia": true
   },
@@ -486,6 +450,42 @@
    "t": 20,
    "cod": 0,
    "dia": false
+  },
+  {
+   "hora": "2027-01-02T22:00",
+   "t": 20,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2027-01-02T23:00",
+   "t": 19,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2027-01-03T00:00",
+   "t": 18,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2027-01-03T01:00",
+   "t": 18,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2027-01-03T02:00",
+   "t": 18,
+   "cod": 0,
+   "dia": false
+  },
+  {
+   "hora": "2027-01-03T03:00",
+   "t": 17,
+   "cod": 45,
+   "dia": false
   }
  ],
  "avisos": [],
@@ -495,35 +495,35 @@
    "aporta": "Caudal simulado del río y pronóstico a 10 días",
    "url": "https://www.globalfloods.eu/",
    "ok": true,
-   "fecha": "2027-01-01T16:37:57+00:00"
+   "fecha": "2027-01-01T22:41:55+00:00"
   },
   {
    "nombre": "Open-Meteo (modelos ECMWF, GFS, ICON y otros)",
    "aporta": "Lluvia pronosticada en Álamo y en la sierra, y temperatura en Álamo hora por hora",
    "url": "https://open-meteo.com/",
    "ok": true,
-   "fecha": "2027-01-01T16:37:57+00:00"
+   "fecha": "2027-01-01T22:41:55+00:00"
   },
   {
    "nombre": "SMN · Conagua",
    "aporta": "Pronóstico oficial para Álamo Temapache",
    "url": "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios",
    "ok": true,
-   "fecha": "2027-01-01T16:37:57+00:00"
+   "fecha": "2027-01-01T22:41:55+00:00"
   },
   {
    "nombre": "Centro Nacional de Huracanes (NHC · NOAA)",
    "aporta": "Huracanes y tormentas cerca de Veracruz",
    "url": "https://www.nhc.noaa.gov/",
    "ok": true,
-   "fecha": "2027-01-01T16:37:57+00:00"
+   "fecha": "2027-01-01T22:41:55+00:00"
   },
   {
    "nombre": "Protección Civil Veracruz",
    "aporta": "Alertas y refugios (captura manual)",
    "url": "https://www.veracruz.gob.mx/proteccioncivil/",
    "ok": true,
-   "fecha": "2027-01-01T16:37:57+00:00",
+   "fecha": "2027-01-01T22:41:55+00:00",
    "manual": true
   }
  ]
